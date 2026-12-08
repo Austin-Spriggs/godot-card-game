@@ -1,0 +1,30 @@
+
+# Godot generated files
+.godot/
+
+# Import cache
+.import/
+
+# Exported builds
+/export.cfg
+/export_presets.cfg
+
+# Mono / C# generated files (if applicable)
+.mono/
+bin/
+obj/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
