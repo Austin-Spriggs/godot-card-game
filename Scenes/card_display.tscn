@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ci1ene1vpcvcy"]
 
+[ext_resource type="Script" uid="uid://c0kx6ka16rkm7" path="res://Scripts/card_display.gd" id="1_k05jh"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k05jh"]
 corner_radius_top_left = 8
 corner_radius_top_right = 8
@@ -28,6 +30,8 @@ corner_radius_bottom_left = 20
 size = Vector2(256, 384)
 
 [node name="CardDisplay" type="Node2D" unique_id=875595426]
+z_index = 1
+script = ExtResource("1_k05jh")
 
 [node name="Base" type="Panel" parent="." unique_id=925605916]
 offset_left = -128.0

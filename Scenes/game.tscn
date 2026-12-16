@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://chkxmvj0kohl8" path="res://Scripts/game.gd" id="1_ebmjs"]
 [ext_resource type="PackedScene" uid="uid://ci1ene1vpcvcy" path="res://Scenes/card_display.tscn" id="2_qxrlw"]
 [ext_resource type="Script" uid="uid://2ikligx5wwpw" path="res://Scripts/card_manager.gd" id="2_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://dy5k6u64qi2ok" path="res://Scenes/card_zone.tscn" id="4_3dryh"]
 
 [node name="Game" type="Node2D" unique_id=1218009381]
 script = ExtResource("1_ebmjs")
@@ -10,5 +11,8 @@ script = ExtResource("1_ebmjs")
 [node name="CardManager" type="Node2D" parent="." unique_id=1727497505]
 script = ExtResource("2_wrm1d")
 
-[node name="CardDisplays" parent="CardManager" unique_id=875595426 instance=ExtResource("2_qxrlw")]
-position = Vector2(35, 29)
+[node name="CardDisplay" parent="CardManager" unique_id=875595426 instance=ExtResource("2_qxrlw")]
+position = Vector2(163, 206)
+
+[node name="CardZone" parent="." unique_id=1208245523 instance=ExtResource("4_3dryh")]
+position = Vector2(372, -6)
