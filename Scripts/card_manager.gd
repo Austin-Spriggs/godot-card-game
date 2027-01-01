@@ -23,12 +23,11 @@ func _input(event):
 			var card = check_for_card()
 
 			if card is CardDisplay:
-				# Set card display object and set is_dragging to true
-				cardDisplay = card
-				cardDisplay.is_dragging = true
-
 				# Set card being dragged
 				card_being_dragged = card
+
+				# I want the card being dragged to be in front of others
+				card_being_dragged.move_to_front()
 
 				# Get card position in relation to the mouse to set the drag offset
 				drag_offset = get_global_mouse_position() - card_being_dragged.position
@@ -53,14 +52,20 @@ func check_for_card() -> Variant:
 
 	# Get results from clicked world space and if there is a result, set the card
 	var results = space_state.intersect_point(params)
-	print(results)
-	var card = results[0].collider.get_parent() if results.size() > 0 else null
 
-	return card
+	# Ensure raycast always detects the top card
+	var top_card: CardDisplay
+	var top_index = -1
+	for result in results:
+		var card = result.collider.get_parent()
 
+		if card is CardDisplay:
+			var index = card.get_index()
 
+			# Set top_card if card's index is higher than previous
+			if index > top_index:
+				top_index = index
+				top_card = card
 
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+	# Return the top card
+	return top_card
