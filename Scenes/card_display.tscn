@@ -39,6 +39,7 @@ offset_top = -191.0
 offset_right = 128.0
 offset_bottom = 193.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_k05jh")
+metadata/_edit_use_anchors_ = true
 
 [node name="Stats" type="Node2D" parent="." unique_id=663191797]
 position = Vector2(-128, -191)
@@ -104,6 +105,8 @@ metadata/_edit_use_anchors_ = true
 [node name="Area2D" type="Area2D" parent="." unique_id=1009533966]
 visible = false
 position = Vector2(-128, -191)
+collision_layer = 3
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1779641399]
 position = Vector2(128, 192)

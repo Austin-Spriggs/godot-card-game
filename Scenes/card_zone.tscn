@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dy5k6u64qi2ok"]
 
+[ext_resource type="Script" uid="uid://cumih3le11h3k" path="res://Scripts/card_zone.gd" id="1_1p6lf"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_26kjj"]
 draw_center = false
 border_width_left = 2
@@ -16,17 +18,22 @@ corner_radius_bottom_left = 8
 size = Vector2(255, 383)
 
 [node name="CardZone" type="Node2D" unique_id=1208245523]
+script = ExtResource("1_1p6lf")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=284220139]
-offset_left = 42.0
-offset_top = 25.0
-offset_right = 342.0
-offset_bottom = 445.0
+offset_left = 57.0
+offset_top = 30.0
+offset_right = 357.0
+offset_bottom = 450.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_26kjj")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=131323973]
 visible = false
+collision_layer = 2
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1939654885]
 position = Vector2(170.5, 217.5)
 shape = SubResource("RectangleShape2D_rg7qj")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
