@@ -1,5 +1,6 @@
 extends Node2D
 
+var cardDisplay
 var card_being_dragged
 var drag_offset = Vector2.ZERO
 
@@ -12,6 +13,7 @@ func _process(_delta: float) -> void:
 
 		card_being_dragged.position = mouse_pos - drag_offset
 
+
 ##
 ###	Handle input events
 ##
@@ -20,24 +22,25 @@ func _input(event):
 		if event.pressed:
 			var card = check_for_card()
 
-			if card:
+			if card is CardDisplay:
+				# Set card display object and set is_dragging to true
+				cardDisplay = card
+				cardDisplay.is_dragging = true
+
+				# Set card being dragged
 				card_being_dragged = card
 
 				# Get card position in relation to the mouse to set the drag offset
 				drag_offset = get_global_mouse_position() - card_being_dragged.position
-				card_hover(card_being_dragged, event.pressed)
 		else:
-			card_hover(card_being_dragged, event.pressed)
 			card_being_dragged = null
-
-
-
 
 
 ##
 ### Check if a card is under the mouse and return it
+### @returns CardDisplay Object or null
 ##
-func check_for_card():
+func check_for_card() -> Variant:
 	# Get world space and creat params object
 	var space_state = get_world_2d().direct_space_state
 	var params = PhysicsPointQueryParameters2D.new() # Obj used to detect entities where clicked
@@ -50,20 +53,12 @@ func check_for_card():
 
 	# Get results from clicked world space and if there is a result, set the card
 	var results = space_state.intersect_point(params)
+	print(results)
 	var card = results[0].collider.get_parent() if results.size() > 0 else null
-
-	# if card:
-	# 	var card_data = card.get_node("CardData").get_meta("resource")
-	# 	card = card_data
 
 	return card
 
 
-func card_hover(card, is_dragging) -> void:
-	if is_dragging:
-		card.scale = Vector2(1.1, 1.1)
-	else:
-		card.scale = Vector2(1, 1)
 
 
 # Called when the node enters the scene tree for the first time.
