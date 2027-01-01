@@ -1,6 +1,5 @@
 extends Node2D
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -14,4 +13,4 @@ func _process(delta: float) -> void:
 func _on_area_2d_area_entered(cardArea: Area2D) -> void:
 	var card = cardArea.get_parent()
 
-	print(card.card_data)
+	print(card.get_card_data())
