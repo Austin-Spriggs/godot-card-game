@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://dk67le7gr613y"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_d8uuo"]
+
+[resource]
+script = ExtResource("1_d8uuo")
+card_name = "Sanji"
+effect = "This Character gains Rush."
+power = 4000
+cost = 2
+effect_cost = 2
+art_path = "res://Art/Starter_01/ST01-004.png"
+card_types = 1
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://cnyqot5gxb56j"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_ofbc7"]
+
+[resource]
+script = ExtResource("1_ofbc7")
+card_name = "Monkey.D.Luffy"
+effect = "Give this Leader or 1 of your Characters up to 1 rested DON!! card."
+power = 5000
+art_path = "res://Art/Starter_01/ST01-001.png"
+card_types = 16
+activate_phases = 1
+keywords = 1
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"

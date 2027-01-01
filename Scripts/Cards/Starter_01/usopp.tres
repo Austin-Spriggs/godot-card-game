@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://cr044q1vu1u1d"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_idwkk"]
+
+[resource]
+script = ExtResource("1_idwkk")
+card_name = "Usopp"
+effect = "Your opponent cannot activate a Blocker Character that has 5000 or more power during this battle."
+power = 2000
+cost = 2
+effect_cost = 2
+counter = 1000
+trigger = "Play this card."
+art_path = "res://Art/Starter_01/ST01-002.png"
+card_types = 1
+activate_phases = 40
+keywords = 56
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"

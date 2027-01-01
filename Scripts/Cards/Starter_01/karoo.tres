@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://d18kb3x3jua8q"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_vuuqh"]
+
+[resource]
+script = ExtResource("1_vuuqh")
+card_name = "Karoo"
+power = 3000
+cost = 1
+counter = 1000
+art_path = "res://Art/Starter_01/ST01-003.png"
+card_types = 1
+keywords = 8
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"

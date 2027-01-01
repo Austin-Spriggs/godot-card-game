@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://cdwo6svfknch0"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_jtd7o"]
+
+[resource]
+script = ExtResource("1_jtd7o")
+card_name = "Thousand Sunny"
+effect = "You may rest this Stage: Up to 1 {Straw Hat Crew} type Leader or Character on your field gains +1000 power during this turn."
+cost = 2
+art_path = "res://Art/Starter_01/ST01-017.png"
+card_types = 4
+activate_phases = 1
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"

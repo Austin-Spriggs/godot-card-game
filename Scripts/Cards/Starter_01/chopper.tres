@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Card" format=3 uid="uid://ms2jjlqboxnf"]
+
+[ext_resource type="Script" uid="uid://b8dcgofjp0sdl" path="res://Scripts/card.gd" id="1_8cvyx"]
+
+[resource]
+script = ExtResource("1_8cvyx")
+card_name = "Tony Tony.Chopper"
+effect = "(After your opponent declares an attack, you may rest this card to make it the new target of the attack)"
+power = 1000
+cost = 1
+art_path = "res://Art/Starter_01/ST01-006.png"
+card_types = 1
+keywords = 4
+metadata/_custom_type_script = "uid://b8dcgofjp0sdl"
